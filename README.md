@@ -4,7 +4,9 @@
 
 ![A tour of ResearchNest](images/tour.webp)
 
-▶ **[Watch the tour (48 seconds)](tour-web.mp4)** · [Download it in full quality](https://github.com/mradrayan/researchnest/raw/main/tour.mp4)
+**The full tour, 48 seconds.** Press play, or [download it in full quality](https://github.com/mradrayan/researchnest/raw/main/tour.mp4).
+
+https://github.com/user-attachments/assets/17d3bd4f-85a6-4f10-9cfd-52dda2bf5a00
 
 > The front page demo runs on made-up prices. The rest shows one ready-made strategy tested on past QQQ prices, 2016 to 2026. Results are simulated on historical data: no real trades were made, and past results do not predict future ones. ResearchNest is a research and learning tool. It does not place trades or give financial advice.
 
