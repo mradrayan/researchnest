@@ -1,0 +1,53 @@
+# ResearchNest
+
+**Find out if your trading idea holds up.** Describe an idea in plain words. ResearchNest writes the rules, puts every trade on the chart, and then tries hard to prove the idea wrong.
+
+![A tour of ResearchNest](images/tour.webp)
+
+▶ **[Watch it in full quality (48 seconds)](tour.mp4)**
+
+> The front page demo runs on made-up prices. The rest shows one ready-made strategy tested on past QQQ prices, 2016 to 2026. Results are simulated on historical data: no real trades were made, and past results do not predict future ones. ResearchNest is a research and learning tool. It does not place trades or give financial advice.
+
+## What it does
+
+### Test an idea on the chart
+Pick a ready-made strategy or describe your own. Every entry, exit and stop is drawn on the chart, with costs included.
+
+![Chart with trades](images/chart.png)
+
+Light or dark, and candles in the colors you like.
+
+![White and gray candles](images/chart-gray.png)
+
+### See the whole picture on one page
+Profit curve, shuffled runs, prop firm odds and market types side by side.
+
+![Dashboard](images/dashboard.png)
+
+### Try to break it
+Eight checks look for the usual ways a backtest fools people, such as too few trades, one lucky trade, or results that vanish when costs double.
+
+![Strategy report](images/report.png)
+
+### Prop firm tester
+Simulates 1,000 accounts against a firm's own rules, with fees and payouts counted.
+
+![Prop firm tester](images/prop-firms.png)
+
+### Settings map
+Tests many settings and looks for an area that works, not a single lucky number. When nothing is stable, it says so.
+
+![Settings map](images/settings-map.png)
+
+### Share strategies
+Publish a strategy, or copy someone else's into your own projects and test it yourself.
+
+![Social](images/social.png)
+
+## How it is made
+
+- **Server:** Python standard library and SQLite
+- **Browser:** plain JavaScript, with charts drawn on canvas
+- **Safety:** shared strategies run in a locked-down part of the browser that cannot reach the network or the page
+
+I designed and directed this project and built it with AI coding tools. The source code is not in this repository.
