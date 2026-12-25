@@ -1,5 +1,7 @@
 # ResearchNest
 
+**Quantitative trading research platform** · Dec 2026 to present
+
 **Find out if your trading idea holds up.** Describe an idea in plain words. ResearchNest writes the rules, puts every trade on the chart, and then tries hard to prove the idea wrong.
 
 ![A tour of ResearchNest](images/tour.webp)
@@ -9,6 +11,16 @@
 https://github.com/user-attachments/assets/17d3bd4f-85a6-4f10-9cfd-52dda2bf5a00
 
 > The front page demo runs on sample data. The rest shows one ready-made strategy tested on past QQQ prices, 2016 to 2026. Results are simulated on historical data: no real trades were made, and past results do not predict future ones. ResearchNest is a research and learning tool. It does not place trades or give financial advice.
+
+## At a glance
+
+- Turns plain-English trading ideas into backtested strategies
+- AI research assistant with 15 analysis tools, including walk-forward testing, parameter optimization, market regimes and Monte Carlo simulation
+- 119M+ one-minute price bars: 98 US stocks and ETFs, more than 10 years
+- 9 order flow tools (coming soon to the online version)
+- Gamma exposure (GEX) through the day for QQQ and SPY
+- Prop firm simulator covering 570+ plans
+- 260+ automated tests, and a load test with 100 simulated users
 
 ## What it does
 
@@ -52,4 +64,4 @@ Publish a strategy, or copy someone else's into your own projects and test it yo
 - **Browser:** plain JavaScript, with charts drawn on canvas
 - **Safety:** shared strategies run in a locked-down part of the browser that cannot reach the network or the page
 
-I designed and directed this project and built it with AI coding tools. The source code is not in this repository.
+I designed and directed this project: I wrote the specifications, and Claude Code implemented them. The source code is not in this repository.
